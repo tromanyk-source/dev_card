@@ -16,6 +16,9 @@ void main() {
     expect(find.text('t.romanyk@istu.edu.ua'), findsOneWidget);
     expect(find.text('+380 00 000 00 00'), findsOneWidget);
 
+    final avatarSize = tester.getSize(find.byType(ClipOval));
+    expect(avatarSize.width, avatarSize.height);
+
     var app = tester.widget<MaterialApp>(find.byType(MaterialApp));
     expect(app.themeMode, ThemeMode.light);
 
