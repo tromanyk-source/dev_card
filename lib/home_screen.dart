@@ -22,14 +22,16 @@ class HomeScreen extends StatelessWidget {
             padding: const EdgeInsets.all(24),
             children: [
               const SizedBox(height: 16),
-              ClipOval(
-                child: SizedBox(
-                  width: 128,
-                  height: 128,
-                  child: Image.asset(
-                    'assets/image.jpg',
-                    fit: BoxFit.cover,
-                    alignment: const Alignment(0, -0.5),
+              Center(
+                child: ClipOval(
+                  child: SizedBox(
+                    width: 128,
+                    height: 128,
+                    child: Image.asset(
+                      'assets/image.jpg',
+                      fit: BoxFit.cover,
+                      alignment: const Alignment(0, -0.5),
+                    ),
                   ),
                 ),
               ),
