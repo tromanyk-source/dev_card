@@ -46,7 +46,7 @@ class HomeScreen extends StatelessWidget {
               const SizedBox(height: 24),
               const ContactTile(icon: Icons.phone, label: '+380 00 000 00 00'),
               const ContactTile(icon: Icons.email, label: 't.romanyk@istu.edu.ua'),
-              const ContactTile(icon: Icons.code, label: 'github.com/username'),
+              const ContactTile(icon: Icons.code, label: 'github.com/tromanuk'),
               const ContactTile(icon: Icons.location_on, label: 'Луцьк, Україна'),
               const SizedBox(height: 24),
               FilledButton.icon(

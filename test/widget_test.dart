@@ -12,7 +12,8 @@ void main() {
     await tester.pumpWidget(const DevCardApp());
 
     expect(find.text('Візитівка'), findsOneWidget);
-    expect(find.text('Імʼя Прізвище'), findsOneWidget);
+    expect(find.text('Тарас Романюк'), findsOneWidget);
+    expect(find.text('t.romanyk@istu.edu.ua'), findsOneWidget);
     expect(find.text('+380 00 000 00 00'), findsOneWidget);
 
     var app = tester.widget<MaterialApp>(find.byType(MaterialApp));
